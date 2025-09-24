@@ -1,0 +1,86 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+:root{
+    --Blue-600: hsl(185, 75%, 39%);
+    --Navy-950: hsl(229, 23%, 23%);
+    --Gray-500: hsl(227, 10%, 46%);
+    --Gray-100: hsl(225, 10%, 92%);
+
+    --font-destaque: 'Kumbh Sans', sans-serif;
+
+    --weights-400: 400;
+    --weights-700: 700;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+*{
+    margin: 0rem;
+    padding: 0rem;
+    box-sizing: border-box;
+    font-size: 1.8rem;
+    font-family: var(--font-destaque);
+}
+
+body{
+    height: 100vh;
+    background-image: url(../images/bg-pattern-top.svg), url(../images/bg-pattern-bottom.svg);
+    background-position: bottom 40vh right 48vw, top 44vh left 45vw;
+    background-repeat: no-repeat, no-repeat;
+    background-color: var(--Blue-600);
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+    background-color: var(--Gray-100);
+    width: 88vw;
+    border-radius: 2rem;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+.main-section{
+    width: 100%;
+    height: 40vh;
+    border-radius: 2rem 2rem 0rem 0rem;
+    background-image: url(../images/bg-pattern-card.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-section img{
+    width: 33%;
+    border-radius: 50%;
+    border: .5rem solid var(--Gray-100);
+}
+
+.main-section h1, p{
+    
+}
+
+.info{
+    width: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+}
+
+
+footer{
+    text-align: center;
+    text-decoration: none;
+    color: var(--White);
+    font-weight: 300;
+}
