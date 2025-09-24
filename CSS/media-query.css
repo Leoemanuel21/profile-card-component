@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 425px){
+    main{
+        width: 78vw;
+    }
+}
+
+@media screen and (min-width: 768px){
+    main{
+        width: 43vw;
+    }
+}
+
+@media screen and (min-width: 1024px){
+    main{
+        width: 43vw;
+    }
+}
+
+@media screen and (min-width: 1440px){
+    main{
+        width: 20vw;
+    }
+}
